@@ -52,7 +52,7 @@ jobs:
           version: latest
 
       - name: Upload the binary
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         with:
           name: flipt
           path: bin/flipt
@@ -91,7 +91,7 @@ jobs:
         run: ./test/api.sh
 
       - name: Upload the log
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         if: ${{ always() }}
         with:
           name: api.log
@@ -130,7 +130,7 @@ jobs:
         run: ./test/api_with_auth.sh
 
       - name: Upload the log
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         if: ${{ always() }}
         with:
           name: api-with-auth.log

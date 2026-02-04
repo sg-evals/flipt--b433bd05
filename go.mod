@@ -1,6 +1,6 @@
 module go.flipt.io/flipt
 
-go 1.18
+go 1.22
 
 require (
 	github.com/Masterminds/squirrel v1.5.3
@@ -9,7 +9,7 @@ require (
 	github.com/coreos/go-oidc/v3 v3.5.0
 	github.com/docker/go-connections v0.4.0
 	github.com/fatih/color v1.14.1
-	github.com/go-chi/chi/v5 v5.0.8-0.20220103191336-b750c805b4ee
+	github.com/go-chi/chi/v5 v5.2.4
 	github.com/go-chi/cors v1.2.1
 	github.com/go-redis/cache/v8 v8.4.4
 	github.com/go-redis/redis/v8 v8.11.5
